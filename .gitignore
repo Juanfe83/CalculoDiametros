@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.vs
+
+# Visual Studio Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# NuGet
+*.nupkg
+.packages
+
+# Logs
+*.log

@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculoDiametros", "CalculoDiametros.csproj", "{EA962C6F-21B7-EFB9-F2D4-C91EB4BA24AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA962C6F-21B7-EFB9-F2D4-C91EB4BA24AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA962C6F-21B7-EFB9-F2D4-C91EB4BA24AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA962C6F-21B7-EFB9-F2D4-C91EB4BA24AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA962C6F-21B7-EFB9-F2D4-C91EB4BA24AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B36DA61-6152-49E1-8FBF-9771FDAFA4B3}
+	EndGlobalSection
+EndGlobal
