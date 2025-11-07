@@ -51,3 +51,25 @@ Contacto
 
 Licencia
 - Añade la licencia que prefieras (MIT/Apache/BSD) en `LICENSE`.
+
+## Nota sobre ImageSharp
+
+- Se ha fijado temporalmente la dependencia `SixLabors.ImageSharp` a la versión `2.1.5` (junto con `SixLabors.ImageSharp.Drawing` 1.0.0 y `SixLabors.Fonts` 1.0.0) para mantener compatibilidad con el código y resolver un conflicto de downgrade de paquetes.
+- NuGet puede mostrar advertencias (NU1902/NU1903) relacionadas con vulnerabilidades conocidas en esa versión. Si el proyecto se usa en producción o en entornos sensibles, revisa las advisories y actualiza a una versión parcheada cuando esté disponible.
+
+Cómo comprobar y actualizar:
+1. Revisar las advisories citadas en la salida de `dotnet restore` (contienen enlaces a los avisos de seguridad).
+2. Ver versiones disponibles y paquetes desactualizados:
+
+```bash
+dotnet list package --outdated
+```
+
+3. Actualizar la versión en `CalculoDiametros.csproj` y ejecutar:
+
+```bash
+dotnet restore
+dotnet build -c Debug
+```
+
+Si quieres, puedo buscar y proponer una versión segura para actualizar y aplicarla.

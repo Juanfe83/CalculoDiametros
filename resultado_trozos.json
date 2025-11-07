@@ -2,405 +2,566 @@
   "Trozos": [
     {
       "Label": 1,
-      "X": 687,
-      "Y": 409,
-      "Radius_Pixels": 61,
-      "DiametroCm": 29.7,
+      "X": 363,
+      "Y": 308,
+      "Radius_Pixels": 34,
+      "DiametroCm": 29.84,
       "DiametroParMenor": 28
     },
     {
       "Label": 2,
-      "X": 788,
-      "Y": 446,
-      "Radius_Pixels": 57,
-      "DiametroCm": 27.75,
+      "X": 454,
+      "Y": 305,
+      "Radius_Pixels": 31,
+      "DiametroCm": 27.2,
       "DiametroParMenor": 26
     },
     {
       "Label": 3,
-      "X": 997,
-      "Y": 353,
-      "Radius_Pixels": 38,
-      "DiametroCm": 18.5,
-      "DiametroParMenor": 18
-    },
-    {
-      "Label": 4,
-      "X": 1095,
-      "Y": 376,
-      "Radius_Pixels": 44,
-      "DiametroCm": 21.42,
-      "DiametroParMenor": 20
-    },
-    {
-      "Label": 5,
-      "X": 1173,
-      "Y": 362,
-      "Radius_Pixels": 36,
-      "DiametroCm": 17.53,
-      "DiametroParMenor": 16
-    },
-    {
-      "Label": 6,
-      "X": 1242,
-      "Y": 391,
-      "Radius_Pixels": 43,
-      "DiametroCm": 20.93,
-      "DiametroParMenor": 20
-    },
-    {
-      "Label": 7,
-      "X": 1332,
-      "Y": 368,
-      "Radius_Pixels": 39,
-      "DiametroCm": 18.99,
-      "DiametroParMenor": 18
-    },
-    {
-      "Label": 8,
-      "X": 605,
-      "Y": 513,
-      "Radius_Pixels": 44,
-      "DiametroCm": 21.42,
-      "DiametroParMenor": 20
-    },
-    {
-      "Label": 9,
-      "X": 734,
-      "Y": 538,
-      "Radius_Pixels": 52,
-      "DiametroCm": 25.31,
-      "DiametroParMenor": 24
-    },
-    {
-      "Label": 10,
-      "X": 867,
-      "Y": 485,
-      "Radius_Pixels": 41,
-      "DiametroCm": 19.96,
-      "DiametroParMenor": 18
-    },
-    {
-      "Label": 11,
-      "X": 954,
-      "Y": 444,
-      "Radius_Pixels": 49,
-      "DiametroCm": 23.85,
+      "X": 532,
+      "Y": 290,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
       "DiametroParMenor": 22
     },
     {
-      "Label": 12,
-      "X": 1157,
-      "Y": 466,
-      "Radius_Pixels": 50,
-      "DiametroCm": 24.34,
+      "Label": 4,
+      "X": 587,
+      "Y": 302,
+      "Radius_Pixels": 32,
+      "DiametroCm": 28.08,
+      "DiametroParMenor": 28
+    },
+    {
+      "Label": 5,
+      "X": 709,
+      "Y": 336,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
       "DiametroParMenor": 24
     },
     {
-      "Label": 13,
-      "X": 1307,
-      "Y": 474,
-      "Radius_Pixels": 42,
-      "DiametroCm": 20.45,
-      "DiametroParMenor": 20
+      "Label": 6,
+      "X": 291,
+      "Y": 346,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
     },
     {
-      "Label": 14,
-      "X": 1386,
-      "Y": 440,
-      "Radius_Pixels": 38,
-      "DiametroCm": 18.5,
-      "DiametroParMenor": 18
+      "Label": 7,
+      "X": 341,
+      "Y": 367,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
     },
     {
-      "Label": 15,
-      "X": 511,
-      "Y": 593,
-      "Radius_Pixels": 63,
-      "DiametroCm": 30.67,
+      "Label": 8,
+      "X": 403,
+      "Y": 363,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 9,
+      "X": 485,
+      "Y": 366,
+      "Radius_Pixels": 35,
+      "DiametroCm": 30.71,
       "DiametroParMenor": 30
     },
     {
+      "Label": 10,
+      "X": 563,
+      "Y": 347,
+      "Radius_Pixels": 24,
+      "DiametroCm": 21.06,
+      "DiametroParMenor": 20
+    },
+    {
+      "Label": 11,
+      "X": 614,
+      "Y": 357,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 12,
+      "X": 665,
+      "Y": 385,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
+    },
+    {
+      "Label": 13,
+      "X": 716,
+      "Y": 408,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
+    },
+    {
+      "Label": 14,
+      "X": 745,
+      "Y": 367,
+      "Radius_Pixels": 19,
+      "DiametroCm": 16.67,
+      "DiametroParMenor": 16
+    },
+    {
+      "Label": 15,
+      "X": 313,
+      "Y": 405,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
       "Label": 16,
-      "X": 646,
-      "Y": 629,
-      "Radius_Pixels": 68,
-      "DiametroCm": 33.1,
-      "DiametroParMenor": 32
+      "X": 367,
+      "Y": 417,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
     },
     {
       "Label": 17,
-      "X": 785,
-      "Y": 630,
-      "Radius_Pixels": 48,
-      "DiametroCm": 23.37,
+      "X": 419,
+      "Y": 432,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
       "DiametroParMenor": 22
     },
     {
       "Label": 18,
-      "X": 832,
-      "Y": 561,
-      "Radius_Pixels": 40,
-      "DiametroCm": 19.47,
-      "DiametroParMenor": 18
+      "X": 476,
+      "Y": 434,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
+      "DiametroParMenor": 22
     },
     {
       "Label": 19,
-      "X": 918,
-      "Y": 559,
-      "Radius_Pixels": 46,
-      "DiametroCm": 22.39,
+      "X": 533,
+      "Y": 413,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
       "DiametroParMenor": 22
     },
     {
       "Label": 20,
-      "X": 1030,
-      "Y": 529,
-      "Radius_Pixels": 62,
-      "DiametroCm": 30.18,
-      "DiametroParMenor": 30
+      "X": 585,
+      "Y": 400,
+      "Radius_Pixels": 22,
+      "DiametroCm": 19.31,
+      "DiametroParMenor": 18
     },
     {
       "Label": 21,
-      "X": 1159,
-      "Y": 567,
-      "Radius_Pixels": 42,
-      "DiametroCm": 20.45,
+      "X": 626,
+      "Y": 404,
+      "Radius_Pixels": 23,
+      "DiametroCm": 20.18,
       "DiametroParMenor": 20
     },
     {
       "Label": 22,
-      "X": 1239,
-      "Y": 539,
-      "Radius_Pixels": 42,
-      "DiametroCm": 20.45,
-      "DiametroParMenor": 20
+      "X": 757,
+      "Y": 410,
+      "Radius_Pixels": 20,
+      "DiametroCm": 17.55,
+      "DiametroParMenor": 16
     },
     {
       "Label": 23,
-      "X": 1342,
-      "Y": 555,
-      "Radius_Pixels": 38,
-      "DiametroCm": 18.5,
-      "DiametroParMenor": 18
+      "X": 274,
+      "Y": 447,
+      "Radius_Pixels": 29,
+      "DiametroCm": 25.45,
+      "DiametroParMenor": 24
     },
     {
       "Label": 24,
-      "X": 1403,
-      "Y": 532,
-      "Radius_Pixels": 31,
-      "DiametroCm": 15.09,
-      "DiametroParMenor": 14
+      "X": 331,
+      "Y": 461,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
     },
     {
       "Label": 25,
-      "X": 868,
-      "Y": 644,
-      "Radius_Pixels": 43,
-      "DiametroCm": 20.93,
-      "DiametroParMenor": 20
+      "X": 392,
+      "Y": 484,
+      "Radius_Pixels": 32,
+      "DiametroCm": 28.08,
+      "DiametroParMenor": 28
     },
     {
       "Label": 26,
-      "X": 968,
-      "Y": 621,
-      "Radius_Pixels": 40,
-      "DiametroCm": 19.47,
-      "DiametroParMenor": 18
+      "X": 445,
+      "Y": 483,
+      "Radius_Pixels": 25,
+      "DiametroCm": 21.94,
+      "DiametroParMenor": 20
     },
     {
       "Label": 27,
-      "X": 1103,
-      "Y": 653,
-      "Radius_Pixels": 47,
-      "DiametroCm": 22.88,
-      "DiametroParMenor": 22
+      "X": 500,
+      "Y": 472,
+      "Radius_Pixels": 25,
+      "DiametroCm": 21.94,
+      "DiametroParMenor": 20
     },
     {
       "Label": 28,
-      "X": 1194,
-      "Y": 657,
-      "Radius_Pixels": 40,
-      "DiametroCm": 19.47,
-      "DiametroParMenor": 18
+      "X": 538,
+      "Y": 471,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
+      "DiametroParMenor": 22
     },
     {
       "Label": 29,
-      "X": 1240,
-      "Y": 642,
-      "Radius_Pixels": 42,
-      "DiametroCm": 20.45,
+      "X": 583,
+      "Y": 439,
+      "Radius_Pixels": 23,
+      "DiametroCm": 20.18,
       "DiametroParMenor": 20
     },
     {
       "Label": 30,
-      "X": 1326,
-      "Y": 646,
-      "Radius_Pixels": 34,
-      "DiametroCm": 16.55,
-      "DiametroParMenor": 16
+      "X": 662,
+      "Y": 439,
+      "Radius_Pixels": 24,
+      "DiametroCm": 21.06,
+      "DiametroParMenor": 20
     },
     {
       "Label": 31,
-      "X": 1399,
-      "Y": 608,
-      "Radius_Pixels": 32,
-      "DiametroCm": 15.58,
-      "DiametroParMenor": 14
+      "X": 714,
+      "Y": 459,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
     },
     {
       "Label": 32,
-      "X": 516,
-      "Y": 727,
-      "Radius_Pixels": 65,
-      "DiametroCm": 31.64,
-      "DiametroParMenor": 30
+      "X": 756,
+      "Y": 459,
+      "Radius_Pixels": 22,
+      "DiametroCm": 19.31,
+      "DiametroParMenor": 18
     },
     {
       "Label": 33,
-      "X": 647,
-      "Y": 757,
-      "Radius_Pixels": 64,
-      "DiametroCm": 31.16,
-      "DiametroParMenor": 30
+      "X": 594,
+      "Y": 491,
+      "Radius_Pixels": 33,
+      "DiametroCm": 28.96,
+      "DiametroParMenor": 28
     },
     {
       "Label": 34,
-      "X": 748,
-      "Y": 723,
-      "Radius_Pixels": 45,
-      "DiametroCm": 21.91,
-      "DiametroParMenor": 20
+      "X": 632,
+      "Y": 540,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
     },
     {
       "Label": 35,
-      "X": 880,
-      "Y": 745,
-      "Radius_Pixels": 53,
-      "DiametroCm": 25.8,
-      "DiametroParMenor": 24
+      "X": 690,
+      "Y": 513,
+      "Radius_Pixels": 33,
+      "DiametroCm": 28.96,
+      "DiametroParMenor": 28
     },
     {
       "Label": 36,
-      "X": 963,
-      "Y": 688,
-      "Radius_Pixels": 47,
-      "DiametroCm": 22.88,
-      "DiametroParMenor": 22
-    },
-    {
-      "Label": 37,
-      "X": 1054,
-      "Y": 742,
-      "Radius_Pixels": 47,
-      "DiametroCm": 22.88,
-      "DiametroParMenor": 22
-    },
-    {
-      "Label": 38,
-      "X": 1139,
-      "Y": 735,
-      "Radius_Pixels": 40,
-      "DiametroCm": 19.47,
-      "DiametroParMenor": 18
-    },
-    {
-      "Label": 39,
-      "X": 1204,
-      "Y": 729,
-      "Radius_Pixels": 35,
-      "DiametroCm": 17.04,
-      "DiametroParMenor": 16
-    },
-    {
-      "Label": 40,
-      "X": 1310,
-      "Y": 718,
-      "Radius_Pixels": 36,
-      "DiametroCm": 17.53,
-      "DiametroParMenor": 16
-    },
-    {
-      "Label": 41,
-      "X": 1388,
-      "Y": 686,
-      "Radius_Pixels": 36,
-      "DiametroCm": 17.53,
-      "DiametroParMenor": 16
-    },
-    {
-      "Label": 42,
-      "X": 565,
-      "Y": 862,
-      "Radius_Pixels": 66,
-      "DiametroCm": 32.13,
-      "DiametroParMenor": 32
-    },
-    {
-      "Label": 43,
-      "X": 679,
-      "Y": 872,
-      "Radius_Pixels": 46,
-      "DiametroCm": 22.39,
-      "DiametroParMenor": 22
-    },
-    {
-      "Label": 44,
-      "X": 797,
-      "Y": 838,
-      "Radius_Pixels": 64,
-      "DiametroCm": 31.16,
-      "DiametroParMenor": 30
-    },
-    {
-      "Label": 45,
-      "X": 906,
-      "Y": 847,
-      "Radius_Pixels": 44,
-      "DiametroCm": 21.42,
-      "DiametroParMenor": 20
-    },
-    {
-      "Label": 46,
-      "X": 995,
-      "Y": 825,
-      "Radius_Pixels": 52,
-      "DiametroCm": 25.31,
+      "X": 756,
+      "Y": 512,
+      "Radius_Pixels": 29,
+      "DiametroCm": 25.45,
       "DiametroParMenor": 24
     },
     {
-      "Label": 47,
-      "X": 1096,
-      "Y": 823,
-      "Radius_Pixels": 49,
-      "DiametroCm": 23.85,
+      "Label": 37,
+      "X": 275,
+      "Y": 503,
+      "Radius_Pixels": 30,
+      "DiametroCm": 26.33,
+      "DiametroParMenor": 26
+    },
+    {
+      "Label": 38,
+      "X": 284,
+      "Y": 558,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 39,
+      "X": 330,
+      "Y": 529,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
       "DiametroParMenor": 22
     },
     {
-      "Label": 48,
-      "X": 1196,
-      "Y": 816,
-      "Radius_Pixels": 41,
-      "DiametroCm": 19.96,
-      "DiametroParMenor": 18
+      "Label": 40,
+      "X": 386,
+      "Y": 548,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
     },
     {
-      "Label": 49,
-      "X": 1293,
-      "Y": 820,
-      "Radius_Pixels": 42,
-      "DiametroCm": 20.45,
+      "Label": 41,
+      "X": 450,
+      "Y": 551,
+      "Radius_Pixels": 36,
+      "DiametroCm": 31.59,
+      "DiametroParMenor": 30
+    },
+    {
+      "Label": 42,
+      "X": 517,
+      "Y": 529,
+      "Radius_Pixels": 33,
+      "DiametroCm": 28.96,
+      "DiametroParMenor": 28
+    },
+    {
+      "Label": 43,
+      "X": 575,
+      "Y": 552,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 44,
+      "X": 632,
+      "Y": 601,
+      "Radius_Pixels": 32,
+      "DiametroCm": 28.08,
+      "DiametroParMenor": 28
+    },
+    {
+      "Label": 45,
+      "X": 685,
+      "Y": 575,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
+    },
+    {
+      "Label": 46,
+      "X": 732,
+      "Y": 561,
+      "Radius_Pixels": 24,
+      "DiametroCm": 21.06,
       "DiametroParMenor": 20
     },
     {
+      "Label": 47,
+      "X": 283,
+      "Y": 614,
+      "Radius_Pixels": 30,
+      "DiametroCm": 26.33,
+      "DiametroParMenor": 26
+    },
+    {
+      "Label": 48,
+      "X": 331,
+      "Y": 590,
+      "Radius_Pixels": 24,
+      "DiametroCm": 21.06,
+      "DiametroParMenor": 20
+    },
+    {
+      "Label": 49,
+      "X": 395,
+      "Y": 617,
+      "Radius_Pixels": 38,
+      "DiametroCm": 33.35,
+      "DiametroParMenor": 32
+    },
+    {
       "Label": 50,
-      "X": 1379,
-      "Y": 790,
-      "Radius_Pixels": 47,
-      "DiametroCm": 22.88,
+      "X": 503,
+      "Y": 595,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 51,
+      "X": 566,
+      "Y": 608,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 52,
+      "X": 726,
+      "Y": 616,
+      "Radius_Pixels": 22,
+      "DiametroCm": 19.31,
+      "DiametroParMenor": 18
+    },
+    {
+      "Label": 53,
+      "X": 765,
+      "Y": 588,
+      "Radius_Pixels": 23,
+      "DiametroCm": 20.18,
+      "DiametroParMenor": 20
+    },
+    {
+      "Label": 54,
+      "X": 333,
+      "Y": 636,
+      "Radius_Pixels": 22,
+      "DiametroCm": 19.31,
+      "DiametroParMenor": 18
+    },
+    {
+      "Label": 55,
+      "X": 441,
+      "Y": 658,
+      "Radius_Pixels": 24,
+      "DiametroCm": 21.06,
+      "DiametroParMenor": 20
+    },
+    {
+      "Label": 56,
+      "X": 487,
+      "Y": 640,
+      "Radius_Pixels": 22,
+      "DiametroCm": 19.31,
+      "DiametroParMenor": 18
+    },
+    {
+      "Label": 57,
+      "X": 539,
+      "Y": 659,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 58,
+      "X": 603,
+      "Y": 652,
+      "Radius_Pixels": 25,
+      "DiametroCm": 21.94,
+      "DiametroParMenor": 20
+    },
+    {
+      "Label": 59,
+      "X": 701,
+      "Y": 656,
+      "Radius_Pixels": 22,
+      "DiametroCm": 19.31,
+      "DiametroParMenor": 18
+    },
+    {
+      "Label": 60,
+      "X": 765,
+      "Y": 641,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
       "DiametroParMenor": 22
+    },
+    {
+      "Label": 61,
+      "X": 281,
+      "Y": 666,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
+      "DiametroParMenor": 22
+    },
+    {
+      "Label": 62,
+      "X": 307,
+      "Y": 715,
+      "Radius_Pixels": 25,
+      "DiametroCm": 21.94,
+      "DiametroParMenor": 20
+    },
+    {
+      "Label": 63,
+      "X": 377,
+      "Y": 702,
+      "Radius_Pixels": 40,
+      "DiametroCm": 35.1,
+      "DiametroParMenor": 34
+    },
+    {
+      "Label": 64,
+      "X": 437,
+      "Y": 712,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
+      "DiametroParMenor": 22
+    },
+    {
+      "Label": 65,
+      "X": 484,
+      "Y": 690,
+      "Radius_Pixels": 26,
+      "DiametroCm": 22.82,
+      "DiametroParMenor": 22
+    },
+    {
+      "Label": 66,
+      "X": 516,
+      "Y": 713,
+      "Radius_Pixels": 22,
+      "DiametroCm": 19.31,
+      "DiametroParMenor": 18
+    },
+    {
+      "Label": 67,
+      "X": 570,
+      "Y": 706,
+      "Radius_Pixels": 31,
+      "DiametroCm": 27.2,
+      "DiametroParMenor": 26
+    },
+    {
+      "Label": 68,
+      "X": 634,
+      "Y": 701,
+      "Radius_Pixels": 28,
+      "DiametroCm": 24.57,
+      "DiametroParMenor": 24
+    },
+    {
+      "Label": 69,
+      "X": 693,
+      "Y": 703,
+      "Radius_Pixels": 27,
+      "DiametroCm": 23.69,
+      "DiametroParMenor": 22
+    },
+    {
+      "Label": 70,
+      "X": 747,
+      "Y": 712,
+      "Radius_Pixels": 34,
+      "DiametroCm": 29.84,
+      "DiametroParMenor": 28
     }
   ],
-  "PromedioDiametroCm": 22.5,
-  "PromedioDiametroParMenor": 21.4
+  "PromedioDiametroCm": 23.99,
+  "PromedioDiametroParMenor": 22.97,
+  "CmPorPixel": 0.43875685557586835
 }
